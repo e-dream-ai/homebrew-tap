@@ -1,6 +1,6 @@
 cask "infinidream" do
-  version "0.17.5"
-  sha256 "da98793b064f055ff5d2eda9251abdd865354eec0e4a1ca683c72293a528f9ca"
+  version "0.17.6"
+  sha256 "d574859971760d56fb23061cdfd97d9727213585c701dcecae7588af5c8186c8"
 
   url "https://github.com/e-dream-ai/client/releases/download/#{version}/infinidream-#{version}.dmg",
       verified: "github.com/e-dream-ai/client/"
